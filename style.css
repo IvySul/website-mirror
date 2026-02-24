@@ -38,33 +38,32 @@ body {
     line-height: 1;
 }
 
-.left .text:nth-child(1) {  /* When */
+.left .text:nth-child(1) { 
     margin-left: -20px;
     transform: rotate(-10deg);
 }
 
-.left .text:nth-child(2) {  /* Did */
+.left .text:nth-child(2) {  
     margin-left: 40px;
     transform: rotate(-4deg);
 }
 
-.left .text:nth-child(3) {  /* You */
+.left .text:nth-child(3) {  
     margin-left: -40px;
     transform: rotate(8deg);
 }
 
-/* RIGHT SIDE — scooted inward */
-.right .text:nth-child(1) {  /* Get */
+.right .text:nth-child(1) {  
     margin-right: -20px;
     transform: rotate(12deg);
 }
 
-.right .text:nth-child(2) {  /* So */
+.right .text:nth-child(2) { 
     margin-right: 50px;
     transform: rotate(-8deg);
 }
 
-.right .text:nth-child(3) {  /* Old? */
+.right .text:nth-child(3) {  
     margin-right: -35px;
     transform: rotate(6deg);
 }
